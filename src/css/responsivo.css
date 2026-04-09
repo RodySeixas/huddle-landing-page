@@ -1,0 +1,55 @@
+@media (max-width: 985px) {
+
+    body {
+        max-width: 468px;
+        background-image: url(../images/bg-mobile.svg);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .cabecalho {
+        padding-bottom: 0;
+    }
+
+    .cabecalho .logo img {
+        width: 150px;
+        max-width: 200px;
+    }
+
+    .conteudo .conteudo-principal {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 3rem 0;
+    }
+
+    .conteudo .tela-mockups img {
+        width: 350px;
+    }
+
+    .conteudo .informacao {
+        padding: 0;
+        align-items: center;
+    }
+
+    .conteudo .informacao .informacao-titulo {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .conteudo .informacao .informacao-paragrafo {
+        font-size: 1rem;
+        letter-spacing: .1rem;
+        line-height: 1.5rem;
+        text-align: center;
+    }
+
+    .conteudo .informacao .informacao-botao {
+        font-size: 0.75rem;
+        width: 200px;
+    }
+
+    .rodape .rodape-redes-sociais {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,95 @@
+body {
+    background-color: var(--purple-700);
+    background-image: url(../images/bg-desktop.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    max-width: 1084px;
+    margin: auto;
+    padding: 3rem;
+}
+
+.cabecalho {
+    padding-bottom: 5rem;
+}
+
+.cabecalho .logo img {
+    max-width: 200px;
+}
+
+.conteudo .conteudo-principal {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.conteudo .tela-mockups img {
+    width: 550px;
+}
+
+.conteudo .informacao {
+    color: white;
+    padding: 3rem 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.conteudo .informacao .informacao-titulo {
+    font-family: var(--font-family-OpenSans);
+    font-size: 2.2rem;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+.conteudo .informacao .informacao-paragrafo {
+    font-family: var(--font-family-Popins);
+    font-size: 0.80rem;
+    padding: 1.5rem 0;
+    font-weight: 200;
+}
+
+.conteudo .informacao .informacao-botao {
+    padding: 0.6rem 2.9rem;
+    width: 147.58px;
+    font-family: var(--font-family-Popins);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--purple-700);
+    border-radius: 30px;
+    border: none;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.4);
+    transition: background-color .5s, color .5s;
+}
+
+.conteudo .informacao .informacao-botao:hover {
+    background-color: var(--magenta-400);
+    color: white;
+    cursor: pointer;
+}
+
+.rodape {
+    padding: 0.5rem 0;
+}
+
+.rodape .rodape-redes-sociais {
+    display: flex;
+    justify-content: flex-end;
+    gap: .5rem;
+}
+
+.rodape .rodape-redes-sociais i {
+    color: white;
+    font-size: 1rem;
+    padding: .5rem .5em;
+    border: 1px solid white;
+    border-radius: 50px;
+    transition: color .5s, border .5s;
+}
+
+.rodape .rodape-redes-sociais i:hover {
+    color: var(--magenta-500);
+    cursor: pointer;
+    border: 1px solid var(--magenta-500);
+}

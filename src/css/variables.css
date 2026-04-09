@@ -1,0 +1,7 @@
+:root {
+    --purple-700: hsl(257, 40%, 49%);
+    --magenta-400: hsl(300, 69%, 71%);
+    --magenta-500: hsl(300, 69%, 60%);
+    --font-family-Popins: 'Poppins', sans-serif;
+    --font-family-OpenSans: 'Open Sans', sans-serif;
+}
